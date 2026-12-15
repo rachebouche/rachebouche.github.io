@@ -198,6 +198,56 @@
       margin-bottom: var(--s3);
     }
 
+    /* ═══ JUSTIFICATION ═══════════════════════════════════════
+       Uniquement sur la prose longue. Sans cesure, une colonne de 60ch
+       justifiee ouvre des rivieres blanches : hyphens:auto est obligatoire.
+       La langue est posee sur <html> par applyLang(), la cesure suit donc
+       le francais ou l'anglais selon le bouton de langue. */
+    #about p,
+    .section-intro,
+    .pub-card .pub-desc {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      hyphenate-limit-chars: 7 4 3;      /* pas de coupe sur les mots courts */
+    }
+
+    /* ═══ BANDEAU DE COUVERTURE ══════════════════════════════
+       Cell Painting → transcriptome → graphes → proteine → molecules :
+       la lecture de gauche a droite suit le pipeline de la these. */
+    #cover {
+      position: relative;
+      width: 100%;                       /* enfant de <body> : deja bord a bord.
+                                            100vw inclurait la barre de defilement
+                                            et deborderait de ~15px. */
+      height: clamp(150px, 22vw, 240px);
+      overflow: hidden;
+      /* l'image se dissout vers le bas au lieu de finir sur une arete */
+      -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent 97%);
+              mask-image: linear-gradient(to bottom, #000 50%, transparent 97%);
+    }
+    #cover img {
+      display: block;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      filter: saturate(.85);
+      opacity: .92;
+    }
+    #cover::after {                      /* les bords rejoignent le fond de page */
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(90deg,
+        var(--bg) 0, transparent 13%, transparent 87%, var(--bg) 100%);
+      pointer-events: none;
+    }
+    :root[data-theme="light"] #cover img {
+      opacity: .45;                      /* texture pale, pas un bloc noir */
+      filter: saturate(.55) contrast(.88) brightness(1.08);
+    }
+    /* le fondu du bandeau fait deja respirer : on resserre le haut du hero */
+    #cover + main #hero { padding-top: var(--s5); }
+
     /* ═══ EN-TÊTE ══════════════════════════════════════════════════════════ */
     #hero {
       position: relative;
@@ -527,6 +577,9 @@
       nav ul::-webkit-scrollbar { display: none; }
       html { scroll-padding-top: 108px; }
       #hero { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: var(--s5); }
+      /* justify-items:center dimensionne les items en max-content : sans cette
+         largeur imposee, la ligne mono de l'eyebrow fait deborder la colonne. */
+      #hero .info { width: 100%; }
       #hero .info .subtitle, #hero .info > p:not(.subtitle):not(.eyebrow) { max-width: 100%; }
       .badges { justify-content: center; }
       .eyebrow { text-align: center; }
@@ -537,6 +590,9 @@
       .edu-card { flex-direction: column; align-items: stretch; }
       .edu-card .period { padding-top: 0; }
       .pub-card .pub-meta { gap: var(--s2) var(--s3); }
+      #cover { height: clamp(120px, 34vw, 170px); }
+      /* colonne trop etroite : la justification y creuse des trous */
+      #about p, .section-intro, .pub-card .pub-desc { text-align: left; }
     }
 
     /* ═══ PRÉFÉRENCES UTILISATEUR ══════════════════════════════════════════ */
@@ -548,7 +604,7 @@
 
     /* ═══ IMPRESSION ═══════════════════════════════════════════════════════ */
     @media print {
-      nav, #progress, .nav-controls, #hero::before { display: none !important; }
+      nav, #progress, .nav-controls, #hero::before, #cover { display: none !important; }
       body { background: #fff; color: #000; font-size: 10.5pt; }
       main { max-width: none; padding: 0; }
       section { padding: 1.2rem 0 0; break-inside: avoid; }
@@ -592,6 +648,19 @@
     </button>
   </div>
 </nav>
+
+  <!-- Bandeau de couverture (decoratif : alt vide + aria-hidden) -->
+  <div id="cover" aria-hidden="true">
+    <picture>
+      <source type="image/webp"
+              srcset="images/profile/bio_ai_banner-1600.webp 1600w,
+                      images/profile/bio_ai_banner-2048.webp 2048w"
+              sizes="100vw" />
+      <img src="images/profile/bio_ai_banner-1600.jpg" alt=""
+           width="2048" height="768"
+           fetchpriority="high" decoding="async" />
+    </picture>
+  </div>
 
 <main>
 
