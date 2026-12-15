@@ -20,7 +20,7 @@
 
 ## About Me
 
-I am a **PhD student in Bioinformatics** at Université Paris Cité (INSERM U1133). My thesis asks which environmental chemicals raise breast cancer risk, and answers it by integrating two kinds of data that are rarely analysed together: **transcriptomic responses** to chemical exposure and **high-content cell imaging**. The approach is comparative — confronting the signature a compound leaves in a cell line with the deregulation measured in tumours, then ranking suspected carcinogens by how closely they resemble those already established, so that a chemical can be flagged without an animal test.
+I hold a **PhD in Bioinformatics** from Université Paris Cité (INSERM U1133), defended on 11 December 2026. My thesis asked which environmental chemicals raise breast cancer risk, and answered it by integrating two kinds of data that are rarely analysed together: **transcriptomic responses** to chemical exposure and **high-content cell imaging**. The approach is comparative — confronting the signature a compound leaves in a cell line with the deregulation measured in tumours, then ranking suspected carcinogens by how closely they resemble those already established, so that a chemical can be flagged without an animal test.
 
 Previously, I worked as a **Research Engineer at Ecole Polytechnique** (Laboratoire d'Optique et Biosciences), where I built custom Graph Neural Network architectures for protein-ligand binding affinity prediction and conducted structure-based virtual screening campaigns targeting ThyX inhibitors. I was also a **laureate of the X-Grant prize** through the X-Novation entrepreneurial program.
 
@@ -85,7 +85,7 @@ scripts, frozen environments, and a stated list of what the work does *not* show
 
 | Degree | Institution | Period |
 |--------|-------------|--------|
-| PhD in Bioinformatics | Université Paris Cité | 2023 – present |
+| PhD in Bioinformatics — *defended 11 December 2026* | Université Paris Cité | 2023 – 2026 |
 | M.Sc. Bioinformatics — *mention In silico Drug Design* | Université Paris Cité | 2018 – 2020 |
 | B.Sc. Life Sciences | Sorbonne Université (UPMC) | 2015 – 2018 |
 
