@@ -39,7 +39,7 @@ Previously, I worked as a **Research Engineer at Ecole Polytechnique** (Laborato
 
 | Year | Title | Journal | DOI |
 |------|-------|---------|-----|
-| 2026 | A Cell Painting-based tool for the risk assessment of mammary carcinogens and endocrine disruptors | *ALTEX* | [10.14573/altex.2607241](https://doi.org/10.14573/altex.2607241) &middot; [code](https://github.com/rachebouche/mammary-carcinogenicity-cellpainting) |
+| in press | A Cell Painting-based tool for the risk assessment of mammary carcinogens and endocrine disruptors | *ALTEX* | [10.14573/altex.2607241](https://doi.org/10.14573/altex.2607241) &middot; [code](https://github.com/rachebouche/mammary-carcinogenicity-cellpainting) |
 | 2025 | Assessment of chemical risk factor for breast cancer based on gene expression profiles | *Scientific Reports* | [10.1038/s41598-025-27732-0](https://doi.org/10.1038/s41598-025-27732-0) &middot; [code](https://github.com/rachebouche/breast-cancer-risk-assessment-transcriptomics) |
 | 2024 | Pred-O3, a web server to predict molecules, olfactory receptors and odor relationships | *Nucleic Acids Research* | [10.1093/nar/gkae305](https://doi.org/10.1093/nar/gkae305) |
 | 2022 | Application of artificial intelligence to decode the relationships between smell, olfactory receptors and small molecules | *Scientific Reports* | [10.1038/s41598-022-23176-y](https://doi.org/10.1038/s41598-022-23176-y) |

@@ -378,10 +378,10 @@
       text-wrap: pretty;
     }
 
-    /* article en révision : statut distinct, pas de confusion avec le publié */
-    .pub-card--review { border-left-color: var(--review); border-style: solid dashed dashed dashed; }
-    .pub-card--review .pub-journal { color: var(--review); }
-    .pub-card--review:hover { border-left-color: var(--review); }
+    /* statut non définitif (accepté, sous presse) : distinct du publié */
+    .pub-card--inpress { border-left-color: var(--review); border-style: solid dashed dashed dashed; }
+    .pub-card--inpress .pub-journal { color: var(--review); }
+    .pub-card--inpress:hover { border-left-color: var(--review); }
 
     .repo-name {
       font-family: var(--mono);
@@ -713,8 +713,8 @@
     <h2>Publications</h2>
     <div class="pub-list">
 
-      <div class="pub-card">
-        <div class="pub-journal">ALTEX &middot; 2026</div>
+      <div class="pub-card pub-card--inpress">
+        <div class="pub-journal" data-i18n="pub.altex26.journal">ALTEX &middot; accepted, in press</div>
         <div class="pub-title" data-i18n="pub.altex26.title">
           A Cell Painting-based tool for the risk assessment of mammary carcinogens and endocrine disruptors
         </div>
@@ -1121,6 +1121,7 @@
       'proj.2.desc'     : 'Morphological profiling of JUMP Cell Painting data and a Guilt-By-Association scoring framework that ranks suspected mammary carcinogens, applied prospectively to endocrine-disruptor candidates from EDLists. Five similarity metrics, three feature representations, leave-one-out validation and a feature-selection stability diagnostic.',
       'proj.3.journal'  : 'Web server \u00b7 Nucleic Acids Research 2024',
       'proj.3.desc'     : 'A deployed web server predicting relationships between molecules, olfactory receptors and odours \u2014 co-authored, and the proof that the models leave the notebook and reach users.',
+      'pub.altex26.journal' : 'ALTEX \u00b7 accepted, in press',
       'pub.altex26.title'   : 'A Cell Painting-based tool for the risk assessment of mammary carcinogens and endocrine disruptors',
       'edu.1.mention'   : 'thesis defended 11 December 2026',
       'exp.heading'     : 'Experience',
@@ -1187,6 +1188,7 @@
       'proj.2.desc'     : "Profilage morphologique des donn\u00e9es Cell Painting du consortium JUMP et cadre de score par guilt-by-association classant des carcinog\u00e8nes mammaires suspect\u00e9s, appliqu\u00e9 de mani\u00e8re prospective \u00e0 des candidats perturbateurs endocriniens issus d\u2019EDLists. Cinq m\u00e9triques de similarit\u00e9, trois repr\u00e9sentations, validation leave-one-out et diagnostic de stabilit\u00e9 de la s\u00e9lection de variables.",
       'proj.3.journal'  : 'Serveur web \u00b7 Nucleic Acids Research 2024',
       'proj.3.desc'     : "Un serveur web d\u00e9ploy\u00e9 qui pr\u00e9dit les relations entre mol\u00e9cules, r\u00e9cepteurs olfactifs et odeurs \u2014 co-sign\u00e9, et la preuve que les mod\u00e8les sortent du notebook pour atteindre des utilisateurs.",
+      'pub.altex26.journal' : 'ALTEX \u00b7 accept\u00e9, sous presse',
       'pub.altex26.title'   : 'A Cell Painting-based tool for the risk assessment of mammary carcinogens and endocrine disruptors',
       'edu.1.mention'   : 'th\u00e8se soutenue le 11 d\u00e9cembre 2026',
       'exp.heading'     : 'Exp\u00e9rience',
